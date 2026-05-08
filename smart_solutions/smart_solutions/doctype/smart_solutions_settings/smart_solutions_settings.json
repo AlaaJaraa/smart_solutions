@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-08 12:36:24.772918",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_dduw",
+  "openweathermap_api_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_dduw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "openweathermap_api_key",
+   "fieldtype": "Data",
+   "label": "Open Weather Map Api Key"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-05-08 12:39:27.098662",
+ "modified_by": "Administrator",
+ "module": "Smart Solutions",
+ "name": "Smart Solutions Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

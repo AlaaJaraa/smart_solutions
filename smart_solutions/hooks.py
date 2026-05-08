@@ -44,7 +44,7 @@ app_license = "mit"
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
+doctype_list_js = {"Employee Checkin": "public/js/employee_checkin.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
@@ -83,12 +83,12 @@ app_license = "mit"
 # ------------
 
 # before_install = "smart_solutions.install.before_install"
-# after_install = "smart_solutions.install.after_install"
+after_install = "smart_solutions.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "smart_solutions.uninstall.before_uninstall"
+before_uninstall = "smart_solutions.uninstall.before_uninstall"
 # after_uninstall = "smart_solutions.uninstall.after_uninstall"
 
 # Integration Setup
@@ -148,23 +148,13 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"smart_solutions.tasks.all"
-# 	],
-# 	"daily": [
-# 		"smart_solutions.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"smart_solutions.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"smart_solutions.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"smart_solutions.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"cron": {
+		"0 10 * * *": [
+			"smart_solutions.tasks.check_late_attendance"
+		]
+	},
+}
 
 # Testing
 # -------
